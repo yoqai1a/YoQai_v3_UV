@@ -1,0 +1,83 @@
+{
+  "20261130": {
+    "Punta Arenas (-53.00, -70.83)": {
+      "punto": "Punta Arenas",
+      "latitud": -53.0,
+      "longitud": -70.83,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-11-30",
+          "hora_local": "12:00",
+          "hora_utc": "2026-11-30 15:00",
+          "uvi_con_nubosidad": 4.0,
+          "uv_bruto": 0.1011
+        },
+        "dia2": {
+          "fecha_local": "2026-12-01",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-01 17:00",
+          "uvi_con_nubosidad": 8.2,
+          "uv_bruto": 0.2056
+        },
+        "dia3": {
+          "fecha_local": "2026-12-02",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-02 17:00",
+          "uvi_con_nubosidad": 9.2,
+          "uv_bruto": 0.2301
+        },
+        "dia4": {
+          "fecha_local": "2026-12-03",
+          "hora_local": "15:00",
+          "hora_utc": "2026-12-03 18:00",
+          "uvi_con_nubosidad": 5.0,
+          "uv_bruto": 0.1243
+        },
+        "dia5": {
+          "fecha_local": "2026-12-04",
+          "hora_local": "15:00",
+          "hora_utc": "2026-12-04 18:00",
+          "uvi_con_nubosidad": 8.2,
+          "uv_bruto": 0.2038
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-11-30",
+          "hora_local": "14:00",
+          "hora_utc": "2026-11-30 17:00",
+          "uvi_despejado": 7.8,
+          "uvucs_bruto": 0.1956
+        },
+        "dia2": {
+          "fecha_local": "2026-12-01",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-01 17:00",
+          "uvi_despejado": 8.3,
+          "uvucs_bruto": 0.208
+        },
+        "dia3": {
+          "fecha_local": "2026-12-02",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-02 17:00",
+          "uvi_despejado": 10.3,
+          "uvucs_bruto": 0.2565
+        },
+        "dia4": {
+          "fecha_local": "2026-12-03",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-03 17:00",
+          "uvi_despejado": 13.0,
+          "uvucs_bruto": 0.3247
+        },
+        "dia5": {
+          "fecha_local": "2026-12-04",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-04 17:00",
+          "uvi_despejado": 11.3,
+          "uvucs_bruto": 0.2814
+        }
+      }
+    }
+  }
+}
