@@ -1,0 +1,11 @@
+fecha_corrida,dia,tipo,fecha_local,hora_local,hora_utc,hora_pronostico,punto,latitud,longitud,uv_bruto,uvucs_bruto,uvi_despejado,uvi_nubosidad,transmision,n_horas_del_dia
+20261210,1,maximo_con_nubosidad,2026-12-10,14:00,2026-12-10 17:00,5,Punta Arenas,-53.00,-70.83,0.2104,0.2133,8.5,8.4,0.987,24
+20261210,1,maximo_cielo_despejado,2026-12-10,14:00,2026-12-10 17:00,5,Punta Arenas,-53.00,-70.83,0.2104,0.2133,8.5,8.4,0.987,24
+20261210,2,maximo_con_nubosidad,2026-12-11,14:00,2026-12-11 17:00,29,Punta Arenas,-53.00,-70.83,0.2094,0.2106,8.4,8.4,0.994,24
+20261210,2,maximo_cielo_despejado,2026-12-11,14:00,2026-12-11 17:00,29,Punta Arenas,-53.00,-70.83,0.2094,0.2106,8.4,8.4,0.994,24
+20261210,3,maximo_con_nubosidad,2026-12-12,14:00,2026-12-12 17:00,53,Punta Arenas,-53.00,-70.83,0.1979,0.1997,8.0,7.9,0.991,24
+20261210,3,maximo_cielo_despejado,2026-12-12,14:00,2026-12-12 17:00,53,Punta Arenas,-53.00,-70.83,0.1979,0.1997,8.0,7.9,0.991,24
+20261210,4,maximo_con_nubosidad,2026-12-13,13:00,2026-12-13 16:00,76,Punta Arenas,-53.00,-70.83,0.1900,0.2010,8.0,7.6,0.945,24
+20261210,4,maximo_cielo_despejado,2026-12-13,14:00,2026-12-13 17:00,77,Punta Arenas,-53.00,-70.83,0.1470,0.2057,8.2,5.9,0.714,24
+20261210,5,maximo_con_nubosidad,2026-12-14,14:00,2026-12-14 17:00,101,Punta Arenas,-53.00,-70.83,0.1877,0.2111,8.4,7.5,0.889,24
+20261210,5,maximo_cielo_despejado,2026-12-14,14:00,2026-12-14 17:00,101,Punta Arenas,-53.00,-70.83,0.1877,0.2111,8.4,7.5,0.889,24
