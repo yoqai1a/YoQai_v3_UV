@@ -1,0 +1,11 @@
+fecha_corrida,dia,tipo,fecha_local,hora_local,hora_utc,hora_pronostico,punto,latitud,longitud,uv_bruto,uvucs_bruto,uvi_despejado,uvi_nubosidad,transmision,n_horas_del_dia
+20270101,1,maximo_con_nubosidad,2027-01-01,15:00,2027-01-01 18:00,6,Punta Arenas,-53.00,-70.83,0.2131,0.2208,8.8,8.5,0.965,24
+20270101,1,maximo_cielo_despejado,2027-01-01,14:00,2027-01-01 17:00,5,Punta Arenas,-53.00,-70.83,0.1713,0.2407,9.6,6.9,0.712,24
+20270101,2,maximo_con_nubosidad,2027-01-02,13:00,2027-01-02 16:00,28,Punta Arenas,-53.00,-70.83,0.2242,0.2312,9.2,9.0,0.970,24
+20270101,2,maximo_cielo_despejado,2027-01-02,14:00,2027-01-02 17:00,29,Punta Arenas,-53.00,-70.83,0.2160,0.2364,9.5,8.6,0.914,24
+20270101,3,maximo_con_nubosidad,2027-01-03,14:00,2027-01-03 17:00,53,Punta Arenas,-53.00,-70.83,0.2319,0.2397,9.6,9.3,0.967,24
+20270101,3,maximo_cielo_despejado,2027-01-03,14:00,2027-01-03 17:00,53,Punta Arenas,-53.00,-70.83,0.2319,0.2397,9.6,9.3,0.967,24
+20270101,4,maximo_con_nubosidad,2027-01-04,14:00,2027-01-04 17:00,77,Punta Arenas,-53.00,-70.83,0.2325,0.2341,9.4,9.3,0.993,24
+20270101,4,maximo_cielo_despejado,2027-01-04,14:00,2027-01-04 17:00,77,Punta Arenas,-53.00,-70.83,0.2325,0.2341,9.4,9.3,0.993,24
+20270101,5,maximo_con_nubosidad,2027-01-05,15:00,2027-01-05 18:00,102,Punta Arenas,-53.00,-70.83,0.1979,0.2131,8.5,7.9,0.929,24
+20270101,5,maximo_cielo_despejado,2027-01-05,14:00,2027-01-05 17:00,101,Punta Arenas,-53.00,-70.83,0.1086,0.2331,9.3,4.3,0.466,24
